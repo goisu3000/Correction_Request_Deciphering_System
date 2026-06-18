@@ -1,0 +1,6 @@
+{
+  "name": "修正依頼解読システム",
+  "description": "クライアントからの曖昧な修正指示を解読し、AE実務ToDoリスト、防衛アラート、逆質問メール案を自動生成するシステム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
